@@ -8,7 +8,7 @@ It's often helpful to organize photos in Lightroom itself without changing where
 
 2. Name the Album you're creating. I recommend using a specific name based on when and where the photos were taken or based on common traits the photos share. My Album collects photos taken on a roll of film, so I'm naming it "Film Photography." Once you're happy with the name, click the "Create" button.
 
-Notice the "Include selected photo" checkbox. If you select multiple photos and then create an Album, you can add those photos to the Album in the same step as creating the Album. Since I only selected one photo in step 1, I can only add that photo in this step--but don't worry, you can add or remove photos after the Album is created.
+* _Notice the "Include selected photo" checkbox. If you select multiple photos and then create an Album, you can add those photos to the Album in the same step as creating the Album. Since I only selected one photo in step 1, I can only add that photo in this step--but don't worry, you can add or remove photos after the Album is created._
 
 ![lightroom-walkthrough-6](https://user-images.githubusercontent.com/52985513/177578584-49dc6b26-b565-41ab-b866-b625b49cf0f9.png)
 
