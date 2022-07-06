@@ -1,7 +1,5 @@
 It's often helpful to organize photos in Lightroom itself without changing where the files are saved on your computer. You can do this by creating Albums in Lightroom. This walkthrough will show you how to create your own Albums. 
 
-# Creating An Album
-
 1. Click the "+" symbol in the Albums section of the sidebar. Notice in this screenshot I only have one picture selected. This will be important later. 
 
 ![lightroom-walkthrough-5b](https://user-images.githubusercontent.com/52985513/177577625-e011a029-a6fa-4ddc-b3e9-ab6a6e6bed8a.jpg)
