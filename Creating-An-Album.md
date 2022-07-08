@@ -10,10 +10,10 @@ It's often helpful to organize photos in Lightroom itself without changing where
 
 ![lightroom-walkthrough-6](https://user-images.githubusercontent.com/52985513/177583735-3a7efe81-2477-4d12-8427-69fdefa12cbf.png)
 
-3. After you've created your album, you can add or remove more photos to it. Since I only added one photo in step 2, I want to add the rest of my photos from that roll of film to my Film Photography Album. I selected all the photos I wanted to add and then dragged and dropped them in the folder. 
+3. After you've created your album, you can add or remove more photos. Since I only added one photo in step 2, I want to add the rest of my photos from that roll of film to my Film Photography Album. I selected all the photos I wanted to add and then dragged and dropped them in the folder. 
 
 ![moving-photos-to-album-b](https://user-images.githubusercontent.com/52985513/177583007-07100883-471a-4989-841f-1b9dbf2649ac.gif)
 
 ***
 
-If you've followed the steps above, you should now have an Album created in Lightroom and added your first photos to it.
+If you've followed the steps above, you've created a Lightroom Album and added your first photos.
