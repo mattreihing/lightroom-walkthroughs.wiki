@@ -1,35 +1,68 @@
-## Search Bar
+# Navigating the Library
 
-## Filters
+## Top Toolbar
 
-## Sidebar
+### Search Bar
 
-## Gallery Options
+### Filters
 
-### Photo Grid
+### Notifications
 
-### Square Grid
+### Export
 
-### Compare (Split View)
+### Help
 
-### Detail
+### Cloud Storage
+
+## Left Sidebar
+
+### Add Photos
+
+### Learn
+
+### Discover
+
+### Photo Collection
+
+### Albums
+
+## Right Sidebar
+
+### Edit
+
+### Crop
+
+### Healing Brush
+
+### Masking
+
+### Hotkey Menu
+
+### Comments
+
+### Keywords
+
+### Info
+
+## Bottom Toolbar Options
+
+### Gallery View Options
+
+#### Photo Grid
+
+#### Square Grid
+
+#### Compare (Split View)
+
+#### Detail
 
 ### Sorting
-
-## Rating and Flagging
 
 ### Rating
 
 ### Flagging
 
-## Thumbnail Size Slider
+### Thumbnail Size Slider
 
-## Info
-
-## Keywords
-
-## Comments
-
-## Introduction to the Editing Panel
 
 ## Conclusion
