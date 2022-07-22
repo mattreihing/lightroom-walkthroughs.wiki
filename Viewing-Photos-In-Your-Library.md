@@ -10,7 +10,7 @@ There are 4 different ways to view your photo gallery in Lightroom. I recommend 
 
 The Photo Grid is the default gallery view in Lightroom. In this view, all photos are evenly spaced on the screen with a thin border around them. This view is helpful for viewing your photos all at once in a semi-detailed way.
 
-![](/Users/matt-r/Desktop/lightroom-walkthroughs/1-navigating-lightroom/screenshots/1-lib-nav-photo-grid.png)
+![](1-lib-nav-photo-grid.png)
 
 > *You can switch between the Photo Grid and the Square Grid by pressing the `G` key.*
 
