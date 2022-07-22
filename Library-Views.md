@@ -28,11 +28,11 @@ The Compare view is used to compare two photos in your library. This is helpful 
 
 If you access the Compare view when you have a photo already selected, you will see it in the left position of this view. If you acccess the Compare view without having a photo selected, follow the directions below to select the photos you want to compare.
 
-1. Click on any photo in your library to add it to the left space.
+1. Click on any photo in the filmstrip at the bottom of the screen to add it to the left space.
 
 ![](https://github.com/mattreihing/lightroom-walkthroughs/blob/main/3-lib-nav-compare-1.png)
 
-2. Click on any other photo to add it to the right space.
+2. Click on another photo to add it to the right space.
 
 ![](https://github.com/mattreihing/lightroom-walkthroughs/blob/main/3-lib-nav-compare-2.png)
 
