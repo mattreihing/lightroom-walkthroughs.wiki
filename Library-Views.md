@@ -32,15 +32,15 @@ If you access the Compare view when you have a photo already selected, you will 
 
 ![](https://github.com/mattreihing/lightroom-walkthroughs/blob/main/3-lib-nav-compare-1.png)
 
-![](https://github.com/mattreihing/lightroom-walkthroughs/blob/main/3-lib-nav-compare-2.png)
-
 2. Click on any other photo to add it to the right space.
 
-![](https://github.com/mattreihing/lightroom-walkthroughs/blob/main/3-lib-nav-compare-3.png)
+![](https://github.com/mattreihing/lightroom-walkthroughs/blob/main/3-lib-nav-compare-2.png)
 
 3. Now you can compare your photos.
 
-To change which photos are in this view, select either the right or left photo being compared by clicking it. Then click the photo you want to take its place in the filmstrip at the bottom of the screen.
+![](https://github.com/mattreihing/lightroom-walkthroughs/blob/main/3-lib-nav-compare-3.png)
+
+To change which photos are being compared, select either the right or left photo being compared by clicking it. Then click the photo you want to take its place in the filmstrip at the bottom of the screen.
 
 > *You can access the Compare view by pressing `Option + C (MacOS) or Alt + C (Windows)` on your keyboard.*
 
